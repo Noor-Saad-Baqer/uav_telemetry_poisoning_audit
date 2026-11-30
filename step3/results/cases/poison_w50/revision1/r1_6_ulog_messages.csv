@@ -1,0 +1,106 @@
+file,kind,timestamp_us,t_from_log_start_s,level,text
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,24084000,0.0,6,[logger] Start mavlink log
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,24372000,0.288,6,[commander] Takeoff detected
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,117732000,93.648,6,[mavlink] partner IP: 127.0.0.1
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,1322668000,1298.584,6,[commander] Returning to launch
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,1322712000,1298.628,6,[navigator] RTL HOME activated
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,1322712000,1298.628,6,[navigator] RTL: return at 101 m (51 m above home)
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,1359164000,1335.08,6,[navigator] RTL: land at home
+PX4-H480-SITL\Ping DoS\001-2021-01-27-09-08-37-708.ulg,logged_message,1415524000,1391.44,6,[commander] Landing detected
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,0,0.0,6,[px4] Startup script returned successfully
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,0,0.0,6,[simulator] Simulator connected on TCP port 4560.
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,800000,0.8,6,"[ecl/EKF] EKF aligned, (pressure height, IMU buf: 22, OBS buf: 14)"
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,900000,0.9,6,[ecl/EKF] 728000: EKF GPS checks passed (WGS-84 origin set)
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,5364000,5.364,6,[ecl/EKF] 5196000: EKF commencing GPS fusion
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,13036000,13.036,6,[mavlink] partner IP: 127.0.0.1
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,26304000,26.304,6,[commander] Takeoff detected
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,449492000,449.492,4,[ecl/EKF] 449324000: EKF GPS fusion timeout - reset to GPS
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,479092000,479.092,4,[ecl/EKF] 478924000: EKF GPS fusion timeout - reset to GPS
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,657504000,657.504,6,[commander] Landing detected
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,657688000,657.688,3,[navigator] mission check failed
+PX4-PLANE-SITL\GPS Spoofing\log_7_2020-8-2-20-07-58.ulg,logged_message,657688000,657.688,4,"[navigator] No valid mission available, refusing takeoff."
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,16112000,0.0,6,[logger] Start mavlink log
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,16407999,0.295999,6,[commander] Takeoff detected
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1396432000,1380.32,6,[commander] Returning to launch
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1396484000,1380.372,6,[navigator] RTL HOME activated
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1396484000,1380.372,6,[navigator] RTL: return at 101 m (51 m above home)
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1434564000,1418.452,6,[navigator] RTL: land at home
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1491292000,1475.18,6,[commander] Landing detected
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1491404000,1475.292,3,[navigator] mission update failed
+PX4-QUAD-SITL\Ping DoS\001-2021-01-27-12-34-48-014.ulg,logged_message,1491404000,1475.292,3,[navigator] mission check failed
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,1240000,0.0,6,[logger] Start file log (type: full)
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,1700000,0.46,6,[ecl/EKF] 1532000: EKF GPS checks passed (WGS-84 origin set)
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,1860000,0.62,6,"[ecl/EKF] EKF aligned, (pressure height, IMU buf: 22, OBS buf: 14)"
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,6264000,5.024,6,[ecl/EKF] 6096000: EKF commencing GPS fusion
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,10224000,8.984,6,[mavlink] partner IP: 127.0.0.1
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,24472000,23.232,6,[commander] Takeoff detected
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,395236000,393.996,6,[commander] Returning to launch
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,395288000,394.048,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,395288000,394.048,6,[navigator] RTL: return at 50 m (50 m above home)
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,407272000,406.032,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,410748000,409.508,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,410748000,409.508,6,[navigator] RTL: return at 50 m (50 m above home)
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,415004000,413.764,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,415004000,413.764,6,[navigator] RTL: land at home
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,455888000,454.648,6,[commander] Landing detected
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,455936000,454.696,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,456092000,454.852,3,[navigator] mission update failed
+PX4-TAIL-SITL\Normal\log_8_2020-8-2-14-56-47.ulg,logged_message,456092000,454.852,3,[navigator] mission check failed
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,22108000,0.0,6,[logger] Start mavlink log
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,22364000,0.256,6,[commander] Takeoff detected
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,393260000,371.152,6,[commander] Returning to launch
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,393304000,371.196,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,393304000,371.196,6,[navigator] RTL: return at 100 m (50 m above home)
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,410664000,388.556,4,[navigator] RTL: unable to use mission landing
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,410664000,388.556,6,[navigator] RTL: land at home
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,451472000,429.364,6,[commander] Landing detected
+PX4-TAIL-SITL\Ping DoS\001-2021-02-01-11-18-20-495.ulg,logged_message,451488000,429.38,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,0,0.0,6,[px4] Startup script returned successfully
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,0,0.0,6,[simulator] Simulator connected on TCP port 4560.
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,800000,0.8,6,"[ecl/EKF] EKF aligned, (pressure height, IMU buf: 22, OBS buf: 14)"
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,904000,0.904,6,[ecl/EKF] 736000: EKF GPS checks passed (WGS-84 origin set)
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,5364000,5.364,6,[ecl/EKF] 5196000: EKF commencing GPS fusion
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,8076000,8.076,6,[mavlink] partner IP: 127.0.0.1
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,25368000,25.368,6,[commander] Takeoff detected
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,308392000,308.392,4,[ecl/EKF] 308224000: EKF GPS fusion timeout - reset to GPS
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,338088000,338.088,4,[ecl/EKF] 337920000: EKF GPS fusion timeout - reset to GPS
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,462088000,462.088,6,[commander] Returning to launch
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,462136000,462.136,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,462136000,462.136,6,[navigator] RTL: return at 101 m (50 m above home)
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,474344000,474.344,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,477700000,477.7,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,477700000,477.7,6,[navigator] RTL: return at 101 m (50 m above home)
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,478148000,478.148,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,478148000,478.148,6,[navigator] RTL: land at home
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,520912000,520.912,6,[commander] Landing detected
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,520932000,520.932,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,521203999,521.203999,3,[navigator] mission update failed
+PX4-VTOL-SITL\GPS Spoofing\log_13_2020-8-2-15-42-58.ulg,logged_message,521203999,521.203999,3,[navigator] mission check failed
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,0,0.0,6,[px4] Startup script returned successfully
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,0,0.0,6,[simulator] Simulator connected on TCP port 4560.
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,808000,0.808,6,"[ecl/EKF] EKF aligned, (pressure height, IMU buf: 22, OBS buf: 14)"
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,900000,0.9,6,[ecl/EKF] 728000: EKF GPS checks passed (WGS-84 origin set)
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,5364000,5.364,6,[ecl/EKF] 5196000: EKF commencing GPS fusion
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,9080000,9.08,6,[mavlink] partner IP: 127.0.0.1
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,15408000,15.408,6,[commander] Takeoff detected
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,375516000,375.516,6,[commander] Returning to launch
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,375560000,375.56,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,375560000,375.56,6,[navigator] RTL: return at 101 m (51 m above home)
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,386928000,386.928,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,390232000,390.232,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,390232000,390.232,6,[navigator] RTL: return at 101 m (51 m above home)
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,390680000,390.68,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,390680000,390.68,6,[navigator] RTL: land at home
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,435288000,435.288,6,[commander] Landing detected
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,435304000,435.304,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,435440000,435.44,3,[navigator] mission update failed
+PX4-VTOL-SITL\Normal\log_15_2020-8-2-15-29-20.ulg,logged_message,435440000,435.44,3,[navigator] mission check failed
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,30096000,0.0,6,[logger] Start mavlink log
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,30288000,0.192,6,[commander] Takeoff detected
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,410124000,380.028,6,[commander] Returning to launch
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,410176000,380.08,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,410176000,380.08,6,[navigator] RTL: return at 101 m (51 m above home)
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,429720000,399.624,4,[navigator] RTL: unable to use mission landing
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,429720000,399.624,6,[navigator] RTL: land at home
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,472032000,441.936,6,[commander] Landing detected
+PX4-VTOL-SITL\Ping DoS\001-2021-01-27-16-19-06-668.ulg,logged_message,472056000,441.96,4,[navigator] RTL: unable to use mission landing

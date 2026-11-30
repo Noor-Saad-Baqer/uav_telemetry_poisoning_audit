@@ -1,0 +1,11 @@
+split,n_train,n_test,overlapping_pairs,test_windows_with_overlap,min_start_distance_samples
+"Rung 2 temporal (flight labels, 42,397 windows)",29671,12326,0,0,52.0
+(counterfactual) Rung 2 without the 25-window purge,29671,12726,4800,384,2.0
+Rung 1 random split seed 0,29677,12720,425317,12720,2.0
+Rung 1 random split seed 1,29677,12720,425176,12720,2.0
+Rung 1 random split seed 2,29677,12720,425686,12720,2.0
+poison_core.temporal_folds on balanced Rung-5 set (P3_PROTOCOL=temporal),1777,376,0,0,52.0
+LOAO PX4-H480-SITL (balanced),2088,459,0,0,
+LOAO PX4-QUAD-HITL (balanced),2010,537,0,0,
+LOAO PX4-QUAD-SITL (balanced),2007,540,0,0,
+LOAO PX4-VTOL-SITL (balanced),2075,472,0,0,

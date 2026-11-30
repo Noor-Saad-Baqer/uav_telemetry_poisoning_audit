@@ -1,0 +1,13 @@
+block,kind,start_row,end_row,n_rows,labels
+0,Sybil Attack,0,19180,19180,"{""Sybil Attack"": 19180}"
+1,Blackhole Attack,19180,35137,15957,"{""Blackhole Attack"": 15957}"
+2,Wormhole Attack,35137,50579,15442,"{""Wormhole Attack"": 15442}"
+3,Flooding Attack,50579,51324,745,"{""Flooding Attack"": 745}"
+4,Sybil Attack,51324,54551,3227,"{""Sybil Attack"": 3227}"
+5,Flooding Attack,54551,57960,3409,"{""Flooding Attack"": 3409}"
+6,mixed,57960,94285,36325,"{""Normal Traffic"": 26172, ""Blackhole Attack"": 10153}"
+7,Sybil Attack,94285,94980,695,"{""Sybil Attack"": 695}"
+8,Flooding Attack,94980,97427,2447,"{""Flooding Attack"": 2447}"
+9,Wormhole Attack,97427,108071,10644,"{""Wormhole Attack"": 10644}"
+10,Sybil Attack,108071,109046,975,"{""Sybil Attack"": 975}"
+11,Flooding Attack,109046,122171,13125,"{""Flooding Attack"": 13125}"

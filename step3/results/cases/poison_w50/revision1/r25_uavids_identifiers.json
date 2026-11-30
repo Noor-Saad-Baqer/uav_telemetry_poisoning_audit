@@ -1,0 +1,13 @@
+{
+ "n_rows": 122171,
+ "n_label_runs": 8561,
+ "flowid_is_global_row_counter": true,
+ "normal_traffic_row_span": [
+  57960,
+  94282
+ ],
+ "normal_traffic_share_of_span": 0.7205351980838587,
+ "sybil_runs_ge_500": 4,
+ "dropped_duplicates_in_manifest": 8219,
+ "verdict": "No explicit capture/session/run identifier. FlowID is a global row counter (1..N); addresses are node IPs reused across labels; ports/protocol are near-constant. File order shows a few long single-label blocks, but all Normal Traffic sits in ONE contiguous region interleaved with Blackhole flows, so no inferred block split can place Normal captures on both sides."
+}

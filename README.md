@@ -110,6 +110,33 @@ A few practical points:
 
 Telemetry result files are in `step3/results/cases/poison_w50/`. `_mlpvictim/` holds the MLP-victim comparison.
 
+## Revision 1 (major revision, November 2026)
+
+The analyses added in response to the reviewers are in `step3/revision1/` (scripts) and
+`step3/results/cases/poison_w50/revision1/` (results). Every script first reproduces the corresponding published number
+and stops if it does not. Run them from the repository root, for example `python step3/revision1/r1_1_manifest.py`.
+
+| Reviewer point | Script(s) | Main result file(s) |
+|---|---|---|
+| R1.1 flight and fold accounting (machine-readable manifest) | `r1_1_manifest.py` | `r1_1_flight_manifest.csv`, `r1_1_fold_accounting.csv`, `r1_1_window_manifest.csv` (one row per window: flight, position, active fraction, label, kept/excluded) |
+| R1.2 / R2.4 false-alarm events (shared-sample merge rule), per-airframe results, budgets | `fa_event_eval_v2.py`, `fa_budget_eval_v2.py`, `ev2_common.py` | `fa_events_v2_*.csv`, `fa_budget_v2_*.csv` |
+| R1.3 decomposition of the Rung 3 to 4 step; revised ladder figure | `r13_rung34_decomposition.py`, `r13_fig3_ladder_v2.py` | `r13_rung34_decomposition*.csv` |
+| R1.4 / R1.5 rates per outcome, paired per-airframe recovery, unclipped values, bracket definitions | `r15_r14_paired_tables.py`, `r15_recovery_variants.py` | `r15_*.csv`, `r14_activation_cluster_exceptions.csv` |
+| R1.6 label rules, attack-log search, label timeline | `r1_6_rules_and_logs.py`, `r1_6_ulog_messages.py`, `r1_6_timeline_figure*.py` | `r1_6_*.csv`, `r1_6_label_timeline*.png` |
+| R1.7 Rung 2 overlap check, detector settings | `r1_7_checks.py` | `r1_7_*.csv`, `r1_7_summary.json` |
+| R1.7 block- and flight-aware (overlap-free) scoring | `r17_block_aware_scoring.py` | `r17_*.csv`, `r17_summary.json` |
+| R1.8 inductive vs transductive trimmed aggregation, tie rules | `r18_trim_inductive.py` | `r18_*.csv` |
+| R2.1 label sensitivity (shifted envelope, uncorrected mask) | `r21_label_sensitivity.py` | `r21_*.csv`, `r21_summary.json` |
+| R2.2 contrasting detector: GRU on raw windows (same airframes, labels, seeds, poisoned windows) | `r22_gru_poison_defense.py`, `r22_summarize.py` | `r22_gru_runs.csv`, `r22_gru_detection.csv`, `r22_summary.md` |
+| R2.3 detection direction at attack-blind operating points | `r23_orientation_detectors.py` | `r23_*.csv` |
+| R2.5 capture-disjoint ISOT evaluation; UAVIDS-2025 identifier check | `r25_isot_capture_disjoint.py`, `r25_uavids_identifiers.py` | `r25_*.csv`, `r25_uavids_identifiers.json` |
+| Revised figures (combined detection/defense figure, 2x2 timeline) | `fig_detect_defense_combined.py`, `r1_6_timeline_figure_2x2.py` | `fig_detect_defense_combined.png`, `r1_6_label_timeline_2x2.png` |
+
+The recurrent baselines (configuration: two recurrent layers of 64 and 32 units, 25 epochs, Adam with learning rate
+1e-3, batch 256, seeds 0-2) are defined in `step3/published_ladder.py` and `step3/seq_core.py`; their per-fold results
+are `p3_published_ladder_*.csv`. The fixed version of the code and results used for the revised paper is the tag
+`v1.1-revision1`.
+
 ## Citation
 
 If you use this code, please cite the paper. The full reference will be added on publication.

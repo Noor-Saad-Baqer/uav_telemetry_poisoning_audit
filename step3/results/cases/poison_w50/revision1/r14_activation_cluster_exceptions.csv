@@ -1,0 +1,4 @@
+placement,rate,fold,seed,auc_activation_cluster,bsr
+most_imp,0.1,PX4-H480-SITL,0,0.4985472777691483,1.0
+most_imp,0.1,PX4-QUAD-SITL,0,0.249924243676413,1.0
+most_imp,0.1,PX4-QUAD-SITL,1,0.2776097364781849,1.0

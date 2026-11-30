@@ -1,0 +1,17 @@
+{
+  "variants": [
+    "env",
+    "raw",
+    "raw_pre",
+    "on-2",
+    "on+2",
+    "end-2",
+    "end+2",
+    "shrink",
+    "grow",
+    "incl_spike"
+  ],
+  "reproduction": "env variant reproduces the published Rung-5 dataset and p3_clean_baseline (rf), p3_damage_curve (TF/BD 0.2) and p3_detection (0.2) exactly",
+  "env_clean_balacc": 0.7215761649785354,
+  "env_clean_recall": 0.820267563886886
+}

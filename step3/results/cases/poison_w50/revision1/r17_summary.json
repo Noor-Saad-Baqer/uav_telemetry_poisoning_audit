@@ -1,0 +1,17 @@
+{
+  "reproduction": "all OOB detection AUCs (5 detectors x 4 attacks x 3 rates x 12 runs), all defence balacc/spoof_recall/asr (4 defences x 2 attacks x 3 rates x 12) and the clean RF baseline equal the published CSVs",
+  "max_abs_diff": {
+    "detection": 1.1102230246251565e-16,
+    "defense": 8.326672684688674e-17
+  },
+  "K": 5,
+  "block_positions": {
+    "block": 50,
+    "block25": 25
+  },
+  "purge_positions": 24,
+  "clean_rf": {
+    "balacc": 0.7215761649785354,
+    "spoof_recall": 0.820267563886886
+  }
+}

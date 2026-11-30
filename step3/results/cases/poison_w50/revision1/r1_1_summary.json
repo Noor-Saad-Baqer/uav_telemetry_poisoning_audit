@@ -1,0 +1,37 @@
+{
+  "reproduction": {
+    "native": "identical to dataset_6b13af9b798a59a7.npz",
+    "balanced": "identical to dataset_f4428a8efea581c5.npz"
+  },
+  "balancing_cap": 1122,
+  "balancing_info": {
+    "Normal": {
+      "n": 29569,
+      "capped": true,
+      "share": 80,
+      "n_flights": 14
+    },
+    "GPS Spoofing": {
+      "n": 374,
+      "capped": false,
+      "share": null,
+      "n_flights": null
+    },
+    "Ping DoS": {
+      "n": 8292,
+      "capped": true,
+      "share": 224,
+      "n_flights": 5
+    }
+  },
+  "native_total": 38235,
+  "native_spoof": 374,
+  "prevalence_all16": 0.009782,
+  "pooled4_native_spoof": 299,
+  "pooled4_native_total": 32356,
+  "prevalence_pooled4": 0.009241,
+  "rebalanced_spoof_tested": 299,
+  "rebalanced_spoof_training_only": 75,
+  "rebalanced_prevalence_all": 0.146839,
+  "rebalanced_prevalence_pooled4": 0.148904
+}

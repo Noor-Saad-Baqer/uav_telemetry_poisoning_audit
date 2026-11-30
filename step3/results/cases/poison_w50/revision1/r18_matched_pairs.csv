@@ -1,0 +1,50 @@
+attack,rate,variant,reference,factor,d_balacc,balacc_hi_lo,d_spoof_recall,spoof_recall_hi_lo,d_bsr,bsr_hi_lo
+backdoor,0.1,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.011658267540855277,1/3,0.0022380437394856623,3/1,0.0,0/0
+backdoor,0.1,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.013073698479312501,1/3,0.001141552511415539,2/1,0.0,0/0
+backdoor,0.1,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.017175562742759276,1/3,-0.003333333333333355,0/2,0.0,0/0
+backdoor,0.1,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,-0.004181184435880947,1/3,0.003333333333333355,2/0,0.0,0/0
+backdoor,0.1,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.06642152861334849,0/4,-0.15724725626852515,0/4,0.0,0/0
+backdoor,0.1,d_trans_neutral,a_trans,"tie rule, transductive 4",0.009268672481004075,3/1,0.004445646078666932,3/0,0.0,0/0
+backdoor,0.1,c_untrim5,a_trans,untrimmed 5 vs published,0.01033316901958306,2/2,0.011142754145638034,4/0,0.0,0/0
+backdoor,0.2,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.004074161097187445,1/2,0.002236842105263148,2/1,0.0,0/0
+backdoor,0.2,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.0023545843776106856,3/1,0.002236842105263176,2/1,0.0,0/0
+backdoor,0.2,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.020122946969783673,0/4,-0.006772610750620828,1/3,0.0,0/0
+backdoor,0.2,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,-0.00413043048069181,1/3,-0.0011561723944564506,1/2,0.0,0/0
+backdoor,0.2,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.0692957708473064,0/4,-0.15046002563486338,0/4,0.0,0/0
+backdoor,0.2,d_trans_neutral,a_trans,"tie rule, transductive 4",0.012475712640812764,2/2,0.0011269326283745718,3/1,0.0,0/0
+backdoor,0.2,c_untrim5,a_trans,untrimmed 5 vs published,0.007063355378839592,3/1,0.005585996955859929,2/0,0.0,0/0
+backdoor,0.3,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",0.004817111986587422,3/1,0.012045581991508458,2/2,0.0,0/0
+backdoor,0.3,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",0.004483945392543681,2/2,0.0011111111111110905,1/1,0.0,0/0
+backdoor,0.3,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.02694627312192209,0/4,-0.033368581270527914,0/4,0.0,0/0
+backdoor,0.3,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,0.003153588488105985,2/2,0.007735119762877496,3/1,0.0,0/0
+backdoor,0.3,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.07311301465230802,0/4,-0.15247396459184487,0/4,0.0,0/0
+backdoor,0.3,d_trans_neutral,a_trans,"tie rule, transductive 4",0.013469368340943644,4/0,0.006727549467275523,3/0,0.0,0/0
+backdoor,0.3,c_untrim5,a_trans,untrimmed 5 vs published,0.027274245354634657,4/0,0.005632259873427858,3/0,0.0,0/0
+none,0.0,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.0008979990519007719,1/2,0.0011111111111111183,1/0,0.008925364758698099,3/1
+none,0.0,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.0016982636021653508,0/2,0.0,0/0,-0.005019490707896515,3/1
+none,0.0,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.00022450454170100387,2/2,0.0,0/0,0.025662843597626196,4/0
+none,0.0,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,0.0025067953481970884,4/0,0.0011111111111110905,1/0,-0.010054146068638841,0/4
+none,0.0,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.053486218466032104,0/4,-0.1559863414243371,0/4,0.018956932761280573,4/0
+none,0.0,d_trans_neutral,a_trans,"tie rule, transductive 4",0.0014612961433771166,2/2,0.008888888888888946,2/0,-0.012833688051079348,0/4
+none,0.0,c_untrim5,a_trans,untrimmed 5 vs published,0.0020565342386152097,2/2,0.008888888888888918,2/0,-0.013936287813099378,0/4
+targeted_flip,0.1,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.00691228165543234,0/4,-0.010121765601217664,0/3,0.010888427192775005,3/1
+targeted_flip,0.1,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.005491932515697323,0/4,-0.0045357686453576795,0/2,-0.0008464334913610575,2/2
+targeted_flip,0.1,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.01199384298484088,1/3,-0.023576864535768655,0/3,0.03352379236437207,4/0
+targeted_flip,0.1,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,-0.0024679738956404074,2/2,-0.00564687975646877,0/3,-0.010620962505020506,0/4
+targeted_flip,0.1,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.05399081739605169,0/4,-0.16059761275334453,0/4,0.016488876126557292,3/1
+targeted_flip,0.1,d_trans_neutral,a_trans,"tie rule, transductive 4",0.0001740697309806083,3/1,1.3418248818397593e-05,2/2,-0.016194131955001495,0/4
+targeted_flip,0.1,c_untrim5,a_trans,untrimmed 5 vs published,0.0037006471934228347,3/1,0.006650845149403201,2/2,-0.01507363677653529,0/4
+targeted_flip,0.2,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.023699029489629653,1/3,-0.0621437154530161,1/3,0.02595374030156638,4/0
+targeted_flip,0.2,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.012376293664145194,1/3,-0.03187094448449891,1/3,0.0064093836919923795,4/0
+targeted_flip,0.2,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.0362108622626303,1/3,-0.09477509412801412,1/3,0.059747690581023936,4/0
+targeted_flip,0.2,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,-0.005468481967570604,2/2,-0.020575983337338746,1/3,0.0011269608008738566,2/2
+targeted_flip,0.2,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.07894506629484035,0/4,-0.2208483537611151,0/4,0.026497978671891673,4/0
+targeted_flip,0.2,d_trans_neutral,a_trans,"tie rule, transductive 4",0.00723515218654977,2/2,0.03284567011135145,3/1,-0.033521896782766396,0/4
+targeted_flip,0.2,c_untrim5,a_trans,untrimmed 5 vs published,0.012857840247928465,2/2,0.04525174236962268,4/0,-0.029334585167918484,1/3
+targeted_flip,0.3,b_ind,b_trans_on_ind,"drop rule (val vs batch), inductive models, published ties",-0.003240969623449788,2/2,-0.003770527917968454,2/2,0.011975196033167067,3/1
+targeted_flip,0.3,b_ind_neutral,b_trans_on_ind_neutral,"drop rule (val vs batch), inductive models, neutral ties",-0.00784443986679026,2/2,-0.02254125610830727,2/2,-0.001388907657023583,1/3
+targeted_flip,0.3,b_ind,b_ind_untrim5,inductive 4 (val drop) vs untrimmed 5,-0.036658939098269214,1/3,-0.10095950492670032,0/4,0.04854965485400266,4/0
+targeted_flip,0.3,b_ind_neutral,b_ind_untrim5,inductive 4 neutral vs untrimmed 5,0.01677537485938209,2/2,0.04055315228711046,2/2,-0.015581718335341544,1/3
+targeted_flip,0.3,b_ind_untrim5,c_untrim5,data loss of the validation split (untrimmed 5 vs 5),-0.10102008436951822,0/4,-0.29281963470319633,0/4,0.02251463914507394,2/2
+targeted_flip,0.3,d_trans_neutral,a_trans,"tie rule, transductive 4",0.03996988928614806,4/0,0.12368380998157491,4/0,-0.05637141575547374,0/4
+targeted_flip,0.3,c_untrim5,a_trans,untrimmed 5 vs published,0.027496711423489695,4/0,0.08455138989025071,4/0,-0.0418616582022379,0/4

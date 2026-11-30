@@ -1,0 +1,21 @@
+fold,train_set,n_train,distinct_vectors,windows_in_duplicate_groups,duplicate_groups,largest_group,dup_groups_with_mixed_labels,first_neighbour_not_self,self_retained_after_drop,rows_with_zero_distance_other_neighbours
+PX4-H480-SITL,clean,2088,2088,0,0,1,0,0,0,0
+PX4-H480-SITL,random_flip@0.2 seed0,2088,2088,0,0,1,0,0,0,0
+PX4-H480-SITL,targeted_flip@0.2 seed0,2088,2088,0,0,1,0,0,0,0
+PX4-H480-SITL,backdoor@0.2 seed0,2088,2088,0,0,1,0,0,0,0
+PX4-H480-SITL,clean_label@0.2 seed0,2088,2088,0,0,1,0,0,0,0
+PX4-QUAD-HITL,clean,2010,2010,0,0,1,0,0,0,0
+PX4-QUAD-HITL,random_flip@0.2 seed0,2010,2010,0,0,1,0,0,0,0
+PX4-QUAD-HITL,targeted_flip@0.2 seed0,2010,2010,0,0,1,0,0,0,0
+PX4-QUAD-HITL,backdoor@0.2 seed0,2010,2010,0,0,1,0,0,0,0
+PX4-QUAD-HITL,clean_label@0.2 seed0,2010,2010,0,0,1,0,0,0,0
+PX4-QUAD-SITL,clean,2007,2007,0,0,1,0,0,0,0
+PX4-QUAD-SITL,random_flip@0.2 seed0,2007,2007,0,0,1,0,0,0,0
+PX4-QUAD-SITL,targeted_flip@0.2 seed0,2007,2007,0,0,1,0,0,0,0
+PX4-QUAD-SITL,backdoor@0.2 seed0,2007,2007,0,0,1,0,0,0,0
+PX4-QUAD-SITL,clean_label@0.2 seed0,2007,2007,0,0,1,0,0,0,0
+PX4-VTOL-SITL,clean,2075,2075,0,0,1,0,0,0,0
+PX4-VTOL-SITL,random_flip@0.2 seed0,2075,2075,0,0,1,0,0,0,0
+PX4-VTOL-SITL,targeted_flip@0.2 seed0,2075,2075,0,0,1,0,0,0,0
+PX4-VTOL-SITL,backdoor@0.2 seed0,2075,2075,0,0,1,0,0,0,0
+PX4-VTOL-SITL,clean_label@0.2 seed0,2075,2075,0,0,1,0,0,0,0

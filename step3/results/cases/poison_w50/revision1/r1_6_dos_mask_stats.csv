@@ -1,0 +1,6 @@
+airframe,normal_flight_median_rate_tx,threshold_rate_tx,telemetry_rows,telemetry_dt_median_s,rate_tx_median_this_flight,innov_samples,active_samples,active_frac,n_active_runs,first_active_s,innov_rows_before_first_telemetry
+PX4-H480-SITL,15.399,23.099,4191,0.26,25.404,6951,6340,0.9121,204,0.0,0
+PX4-QUAD-HITL,39.274,58.912,2989,0.496,71.774,7366,3639,0.494,1165,0.8,0
+PX4-QUAD-SITL,14.958,22.437,3021,0.488,71.981,7371,3655,0.4959,1050,1.0,0
+PX4-TAIL-SITL,15.321,22.981,879,0.496,100.173,2144,1144,0.5336,374,0.8,0
+PX4-VTOL-SITL,15.061,22.591,904,0.496,100.357,2209,1111,0.5029,358,0.6,0

@@ -1,0 +1,8 @@
+fold,native_train_Normal,native_train_GPS Spoofing,native_train_Ping DoS,native_train_total,native_test_Normal,native_test_GPS Spoofing,native_test_Ping DoS,native_test_total,native_test_prevalence,native_train_prevalence,rebalanced_train_Normal,rebalanced_train_GPS Spoofing,rebalanced_train_Ping DoS,rebalanced_train_total,rebalanced_test_Normal,rebalanced_test_GPS Spoofing,rebalanced_test_Ping DoS,rebalanced_test_total,rebalanced_test_prevalence,rebalanced_train_prevalence
+PX4-H480-SITL,22447,299,4841,27587,7122,75,3451,10648,0.00704,0.01084,893,299,896,2088,160,75,224,459,0.1634,0.1432
+PX4-QUAD-HITL,22303,301,6602,29206,7266,73,1690,9029,0.00809,0.01031,813,301,896,2010,240,73,224,537,0.13594,0.14975
+PX4-QUAD-SITL,21830,298,6316,28444,7739,76,1976,9791,0.00776,0.01048,813,298,896,2007,240,76,224,540,0.14074,0.14848
+PX4-VTOL-SITL,27315,299,7733,35347,2254,75,559,2888,0.02597,0.00846,880,299,896,2075,173,75,224,472,0.1589,0.1441
+POOLED 4 test folds (test columns only meaningful),,,,,24381,299,7676,32356,0.00924,,,,,,813,299,896,2008,0.1489,
+TRAINING-ONLY airframes (PLANE-SITL + TAIL-SITL),,,,,5188,75,616,5879,,,,,,,240,75,224,539,,
+ALL 16 flights (whole dataset),,,,,29569,374,8292,38235,0.00978,,,,,,1053,374,1120,2547,0.14684,

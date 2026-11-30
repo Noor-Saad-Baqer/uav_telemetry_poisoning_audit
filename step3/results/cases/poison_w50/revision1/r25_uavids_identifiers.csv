@@ -1,0 +1,9 @@
+column,n_unique,dtype,unique_per_label,example
+FlowID,122171,int64,"{""Blackhole Attack"": 26110, ""Flooding Attack"": 19726, ""Normal Traffic"": 26172, ""Sybil Attack"": 24077, ""Wormhole Attack"": 26086}",1
+SrcAddr,176,object,"{""Blackhole Attack"": 110, ""Flooding Attack"": 120, ""Normal Traffic"": 95, ""Sybil Attack"": 37, ""Wormhole Attack"": 150}",192.168.0.150
+DstAddr,218,object,"{""Blackhole Attack"": 110, ""Flooding Attack"": 200, ""Normal Traffic"": 100, ""Sybil Attack"": 108, ""Wormhole Attack"": 150}",192.168.0.16
+SrcPort,2,int64,"{""Blackhole Attack"": 2, ""Flooding Attack"": 1, ""Normal Traffic"": 2, ""Sybil Attack"": 1, ""Wormhole Attack"": 2}",9
+DstPort,2,int64,"{""Blackhole Attack"": 2, ""Flooding Attack"": 1, ""Normal Traffic"": 2, ""Sybil Attack"": 1, ""Wormhole Attack"": 2}",9
+Protocol,1,object,"{""Blackhole Attack"": 1, ""Flooding Attack"": 1, ""Normal Traffic"": 1, ""Sybil Attack"": 1, ""Wormhole Attack"": 1}",UDP
+FlowDuration/s,62227,float64,"{""Blackhole Attack"": 22217, ""Flooding Attack"": 10253, ""Normal Traffic"": 15342, ""Sybil Attack"": 3444, ""Wormhole Attack"": 16224}",175.007
+SrcAddr /24 subnet,2,derived,"{""Blackhole Attack"": {""10.10.0"": 0, ""192.168.0"": 26110}, ""Flooding Attack"": {""10.10.0"": 0, ""192.168.0"": 19726}, ""Normal Traffic"": {""10.10.0"": 0, ""192.168.0"": 26172}, ""Sybil Attack"": {""10.10.0"": 575, ""192.168.0"": 23502}, ""Wormhole Attack"": {""10.10.0"": 0, ""192.168.0"": 26086}}",192.168.0
